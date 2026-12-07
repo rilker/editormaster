@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Editor de vídeo com legenda automática sincronizada com a fala e edição por IA.</b><br/>
-  Legendas estilosas · Estilo propaganda · Remover fundo com IA · Narração do ElevenLabs · Fotos · 16:9 e 9:16 · Skills de edição
+  Legendas estilosas · Modelos prontos · Efeitos sonoros · B-roll · Animações e keyframes · Remover fundo com IA · 16:9 e 9:16 · Skills de edição
 </p>
 
 <p align="center">
@@ -34,9 +34,10 @@
 1. Dê dois cliques no arquivo baixado.
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
 3. Escolha a pasta, clique em **Instalar** e depois em **Concluir**.
-4. Na primeira vez, o programa verifica o seu computador e mostra o que falta (por exemplo, o modelo de reconhecimento de fala), com um botão para baixar.
+4. Na primeira vez, o programa verifica o seu computador e **já baixa sozinho** os modelos de IA recomendados para ele. Dá para continuar usando enquanto baixa.
+5. Quando sair uma versão nova, o próprio programa avisa e atualiza com um clique.
 
-<sub>Para conferir o arquivo (SHA-256): `7f899d6a4f84abcb55fff8c43235449f60b7e69785b19d33180e016359cbe189`</sub>
+<sub>Para conferir o arquivo (SHA-256): `4a392877bd66b6e58e8b48c17591ab2a306fb109669c1f709297a7c4b8493040`</sub>
 
 ---
 
@@ -46,11 +47,15 @@
 |---|---|---|
 | 💬 | **Legenda automática** | Reconhece a fala (Whisper) e cria a legenda **sincronizada palavra por palavra**. |
 | 🎨 | **36 estilos de legenda** | Destaque colorido, karaokê, caixa na palavra, neon, 3D, gamer, dourado, serifa, manuscrita... e você personaliza tudo. Arraste a legenda para qualquer lugar do vídeo. |
-| 📣 | **Estilo propaganda** | 12 transições, textos de oferta e preço, música de fundo que abaixa quando alguém fala, filtros de cor, logo e tela final "Compre agora". |
+| ⚡ | **Modelos prontos (1 clique)** | Reels/TikTok viral, Propaganda 30 s, Tutorial YouTube, Corte de podcast e Vlog cinematográfico: cortes, legenda, zooms, cor e sons de uma vez. |
+| 🔊 | **Efeitos sonoros** | Biblioteca de sons (whoosh, pop, ding, impacto, dinheiro...) e **sons automáticos** nas transições, textos e zooms. |
+| 🎞️ | **B-roll** | Vídeos e fotos por cima do vídeo principal. No automático, você escolhe uma pasta e cada arquivo entra quando a fala cita o nome dele. |
+| 🌀 | **Animações e keyframes** | Entrada e saída (aparecer, zoom, deslizar, girar) em clipes, textos e B-roll. Keyframes para o vídeo andar e crescer ao longo do tempo. |
+| 📣 | **Estilo propaganda** | 58 transições, textos de oferta e preço, música de fundo que abaixa quando alguém fala, filtros de cor, logo e tela final "Compre agora". |
 | 🪄 | **Remover fundo** | Recorta a pessoa com IA (sem tela verde) ou remove tela verde/azul. Troque por cor, desfoque ou imagem, ou salve transparente (PNG, WebM, MOV). |
 | 🖼️ | **Fotos e ajuste no quadro** | Importe fotos junto com os vídeos. Arraste e redimensione na prévia, ou use "Preencher tela" no formato vertical. |
 | 🎙️ | **Narração (ElevenLabs)** | Importe o MP3 da voz e gere a legenda a partir dela. Cole o seu roteiro para a legenda sair com o texto exato. |
-| ✂️ | **Cortes** | Linha do tempo com cortar, dividir, arrastar e desfazer, além de **remover silêncios** automaticamente. |
+| ✂️ | **Cortes** | Linha do tempo com lâmina, dividir, excluir à esquerda/direita, congelar, inverter, velocidade, ímã, som por faixa e **remover silêncios** automaticamente. |
 | 🔍 | **Zoom e enquadramento** | Zoom de impacto e vídeo deitado em formato vertical com fundo desfocado. |
 | 🤖 | **Edição com IA (skills)** | Importe uma skill (SKILL.md, por exemplo do skills.sh) e a IA edita o vídeo seguindo as regras dela. |
 | 📤 | **Exportar** | MP4 em 16:9 (YouTube), 9:16 (Reels, TikTok, Shorts) ou os dois de uma vez, na pasta que você escolher. |
