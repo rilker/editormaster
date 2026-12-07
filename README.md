@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Editor de vídeo com legenda automática sincronizada com a fala e edição por IA.</b><br/>
-  Legendas estilosas · Narração do ElevenLabs · Corte de silêncios · Zoom · 16:9 e 9:16 · Skills de edição
+  Legendas estilosas · Estilo propaganda · Remover fundo com IA · Narração do ElevenLabs · Fotos · 16:9 e 9:16 · Skills de edição
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 3. Escolha a pasta, clique em **Instalar** e depois em **Concluir**.
 4. Na primeira vez, o programa verifica o seu computador e mostra o que falta (por exemplo, o modelo de reconhecimento de fala), com um botão para baixar.
 
-<sub>Para conferir o arquivo (SHA-256): `bd055889e4243e5c39bef71f043a9a303088c72b7048683178e3674686685ce1`</sub>
+<sub>Para conferir o arquivo (SHA-256): `92c30daf9a138e246a4205218b80f2de1ea6c54f5982fe61a7555a94525151bd`</sub>
 
 ---
 
@@ -45,7 +45,10 @@
 | | Recurso | Para que serve |
 |---|---|---|
 | 💬 | **Legenda automática** | Reconhece a fala (Whisper) e cria a legenda **sincronizada palavra por palavra**. |
-| 🎨 | **16 estilos de legenda** | Destaque colorido, karaokê, caixa na palavra, neon, sombra 3D, palavra por palavra... e você personaliza tudo. Arraste a legenda para qualquer lugar do vídeo. |
+| 🎨 | **36 estilos de legenda** | Destaque colorido, karaokê, caixa na palavra, neon, 3D, gamer, dourado, serifa, manuscrita... e você personaliza tudo. Arraste a legenda para qualquer lugar do vídeo. |
+| 📣 | **Estilo propaganda** | 12 transições, textos de oferta e preço, música de fundo que abaixa quando alguém fala, filtros de cor, logo e tela final "Compre agora". |
+| 🪄 | **Remover fundo** | Recorta a pessoa com IA (sem tela verde) ou remove tela verde/azul. Troque por cor, desfoque ou imagem, ou salve transparente (PNG, WebM, MOV). |
+| 🖼️ | **Fotos e ajuste no quadro** | Importe fotos junto com os vídeos. Arraste e redimensione na prévia, ou use "Preencher tela" no formato vertical. |
 | 🎙️ | **Narração (ElevenLabs)** | Importe o MP3 da voz e gere a legenda a partir dela. Cole o seu roteiro para a legenda sair com o texto exato. |
 | ✂️ | **Cortes** | Linha do tempo com cortar, dividir, arrastar e desfazer, além de **remover silêncios** automaticamente. |
 | 🔍 | **Zoom e enquadramento** | Zoom de impacto e vídeo deitado em formato vertical com fundo desfocado. |
@@ -56,6 +59,14 @@
 
 <p align="center">
   <img src="assets/tela-estilos.png" width="820" alt="Estilos de legenda e formato vertical" />
+</p>
+
+<p align="center">
+  <img src="assets/tela-propaganda.png" width="820" alt="Edição estilo propaganda" />
+</p>
+
+<p align="center">
+  <img src="assets/tela-fundo.png" width="820" alt="Fundo removido com IA" />
 </p>
 
 <p align="center">
@@ -88,7 +99,7 @@ Veja o **[tutorial em PDF](Tutorial-EditorMaster.pdf)**: cada tela explicada, co
 
 | Plano | Preço |
 |---|---|
-| **Teste** (tudo liberado) | 7 dias grátis |
+| **Teste** (tudo liberado; depois as funções automáticas ficam só na versão paga) | 7 dias grátis |
 | **Mensal** (30 dias) | R$ 40,00 |
 | **Vitalícia** | R$ 200,00 |
 
