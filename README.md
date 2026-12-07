@@ -109,6 +109,3 @@ Para comprar, abra o EditorMaster → clique em **Licença** (canto de cima) →
   <img src="assets/tela-licenca.png" width="820" alt="Tela de licença do EditorMaster" />
 </p>
 
----
-
-<sub>Feito com tecnologias de código aberto: whisper.cpp (MIT), llama.cpp (MIT), Qwen3 (Apache 2.0), FFmpeg (LGPL), libass (ISC), Electron e React (MIT). Fontes com licença OFL/Apache.</sub>
