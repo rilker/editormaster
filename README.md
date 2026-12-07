@@ -36,7 +36,7 @@
 3. Escolha a pasta, clique em **Instalar** e depois em **Concluir**.
 4. Na primeira vez, o programa verifica o seu computador e mostra o que falta (por exemplo, o modelo de reconhecimento de fala), com um botão para baixar.
 
-<sub>Para conferir o arquivo (SHA-256): `947c78e363bdc51b9c6b17be11dc16e53ae001bd282c2c6d6c781e573de376c7`</sub>
+<sub>Para conferir o arquivo (SHA-256): `e9b67e3284834c928ce59b6bd71e05cf26e72455a3b226f7a43719f37e1eb50c`</sub>
 
 ---
 
