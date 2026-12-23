@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Editor de vídeo com legenda automática sincronizada com a fala e edição por IA.</b><br/>
-  Legendas estilosas · Modelos prontos · Efeitos sonoros · B-roll · Animações e keyframes · Remover fundo com IA · Melhorar fotos · 16:9 e 9:16 · Skills de edição
+  Legendas estilosas · 19 efeitos prontos · Modelos prontos · Efeitos sonoros · B-roll · Animações e keyframes · Remover fundo com IA · Melhorar fotos · 16:9 e 9:16 · Skills de edição
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@
 4. Na primeira vez, o programa verifica o seu computador e **já baixa sozinho** os modelos de IA recomendados para ele. Dá para continuar usando enquanto baixa.
 5. Quando sair uma versão nova, o próprio programa avisa e atualiza com um clique.
 
-<sub>Para conferir o arquivo (SHA-256): `084b4b803d5f3e792dbd93da37098936dd877de03b33bbbf92cc40ed0090ae17`</sub>
+<sub>Para conferir o arquivo (SHA-256): `4b0271b7d648a96adf320f78afb56786f06448f664bb2d9a442440b263179a79`</sub>
 
 ---
 
@@ -53,6 +53,7 @@
 | 💬 | **Legenda automática** | Reconhece a fala (Whisper) e cria a legenda **sincronizada palavra por palavra**. |
 | 🎨 | **36 estilos de legenda** | Destaque colorido, karaokê, caixa na palavra, neon, 3D, gamer, dourado, serifa, manuscrita... e você personaliza tudo. Arraste a legenda para qualquer lugar do vídeo. |
 | ⚡ | **Modelos prontos (1 clique)** | Reels/TikTok viral, Propaganda 30 s, Tutorial YouTube, Corte de podcast e Vlog cinematográfico: cortes, legenda, zooms, cor e sons de uma vez. |
+| 🎬 | **19 efeitos prontos** | Quatro pastas: **Cinema** (barras de filme, cor, câmera lenta suave, texto de trailer), **Gameplay** (zoom no tiro, tremida, flash, contador de abates), **Animação de Pessoa** (congelar e voar, clones, câmera girando, gigante na cidade, sumir na fumaça) e **Loja e Vendas** (zoom no produto, preço pulando, seta, antes e depois). Cada um tem mini tutorial, prévia e uma barrinha de força. |
 | 🔊 | **Efeitos sonoros** | Biblioteca de sons (whoosh, pop, ding, impacto, dinheiro...) e **sons automáticos** nas transições, textos e zooms. |
 | 🎞️ | **B-roll** | Vídeos e fotos por cima do vídeo principal. No automático, você escolhe uma pasta e cada arquivo entra quando a fala cita o nome dele. |
 | 🌀 | **Animações e keyframes** | Entrada e saída (aparecer, zoom, deslizar, girar) em clipes, textos e B-roll. Keyframes para o vídeo andar e crescer ao longo do tempo. |
@@ -68,6 +69,15 @@
 | 📤 | **Exportar** | MP4 em 16:9 (YouTube), 9:16 (Reels, TikTok, Shorts) ou os dois de uma vez, na pasta que você escolher. |
 
 **Tudo roda no seu computador:** o vídeo não vai para a internet e não há mensalidade de IA. Usa a placa de vídeo (NVIDIA, AMD ou Intel) quando disponível.
+
+<p align="center">
+  <img src="assets/tela-voar.png" width="820" alt="Efeito Congelar e voar: a IA refaz o fundo atrás da pessoa" />
+</p>
+
+<p align="center">
+  <img src="assets/tela-efeitos.png" width="820" alt="Efeitos de Gameplay: zoom no tiro e contador de abates" />
+  <br/><sub>Jogo mostrado: <a href="https://openarena.ws">OpenArena</a> (licença GPL), gravação de Drummyfish e desenvolvedores do OpenArena.</sub>
+</p>
 
 <p align="center">
   <img src="assets/tela-imagem.png" width="820" alt="Aba Imagem: fundo da foto removido com IA" />
