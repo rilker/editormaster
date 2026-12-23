@@ -70,6 +70,14 @@
 **Tudo roda no seu computador:** o vídeo não vai para a internet e não há mensalidade de IA. Usa a placa de vídeo (NVIDIA, AMD ou Intel) quando disponível.
 
 <p align="center">
+  <img src="assets/tela-imagem.png" width="820" alt="Aba Imagem: fundo da foto removido com IA" />
+</p>
+
+<p align="center">
+  <img src="assets/tela-qualidade.png" width="820" alt="Aba Qualidade: foto antes e depois de melhorar" />
+</p>
+
+<p align="center">
   <img src="assets/tela-estilos.png" width="820" alt="Estilos de legenda e formato vertical" />
 </p>
 
