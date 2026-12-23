@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Editor de vídeo com legenda automática sincronizada com a fala e edição por IA.</b><br/>
-  Legendas estilosas · Modelos prontos · Efeitos sonoros · B-roll · Animações e keyframes · Remover fundo com IA · 16:9 e 9:16 · Skills de edição
+  Legendas estilosas · Modelos prontos · Efeitos sonoros · B-roll · Animações e keyframes · Remover fundo com IA · Melhorar fotos · 16:9 e 9:16 · Skills de edição
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@
 4. Na primeira vez, o programa verifica o seu computador e **já baixa sozinho** os modelos de IA recomendados para ele. Dá para continuar usando enquanto baixa.
 5. Quando sair uma versão nova, o próprio programa avisa e atualiza com um clique.
 
-<sub>Para conferir o arquivo (SHA-256): `4a392877bd66b6e58e8b48c17591ab2a306fb109669c1f709297a7c4b8493040`</sub>
+<sub>Para conferir o arquivo (SHA-256): `084b4b803d5f3e792dbd93da37098936dd877de03b33bbbf92cc40ed0090ae17`</sub>
 
 ---
 
@@ -58,6 +58,8 @@
 | 🌀 | **Animações e keyframes** | Entrada e saída (aparecer, zoom, deslizar, girar) em clipes, textos e B-roll. Keyframes para o vídeo andar e crescer ao longo do tempo. |
 | 📣 | **Estilo propaganda** | 58 transições, textos de oferta e preço, música de fundo que abaixa quando alguém fala, filtros de cor, logo e tela final "Compre agora". |
 | 🪄 | **Remover fundo** | Recorta a pessoa com IA (sem tela verde) ou remove tela verde/azul. Troque por cor, desfoque ou imagem, ou salve transparente (PNG, WebM, MOV). |
+| 🧍 | **Imagem (tirar fundo de foto)** | Recorta a pessoa ou o objeto da foto com IA, para usar por cima do vídeo ou na capa. |
+| 💎 | **Qualidade (melhorar foto)** | Deixa a foto mais nítida e até 4x maior com IA. Precisa de placa de vídeo compatível. |
 | 🖼️ | **Fotos e ajuste no quadro** | Importe fotos junto com os vídeos. Arraste e redimensione na prévia, ou use "Preencher tela" no formato vertical. |
 | 🎙️ | **Narração (ElevenLabs)** | Importe o MP3 da voz e gere a legenda a partir dela. Cole o seu roteiro para a legenda sair com o texto exato. |
 | ✂️ | **Cortes** | Linha do tempo com lâmina, dividir, excluir à esquerda/direita, congelar, inverter, velocidade, ímã, som por faixa e **remover silêncios** automaticamente. |
